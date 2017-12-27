@@ -39,7 +39,7 @@ content:
 *   home directory
 *   login shell
 
-For this tutorial, I'm interested in the username and the login shell. The other
+For this tutorial, we're interested in the username and the login shell. The other
 fields can be ignored. Going back to the `users.tstconfig` file we can express
 this as follows:
 
@@ -205,8 +205,8 @@ belong to?'. This would mean querying `/etc/group` by user instead of by group.
 Unfortunately this is not possible given the syntax of `/etc/group` and the way
 Tstconfig works.
 
-Looking for a workaround, I discovered a simple command called `groups` which
-does just that. Let's give it a try:
+As a workaround, we can use the Linux command called `groups`.
+Let's give it a try:
 
     $ groups myuser
     myuser : myuser adm cdrom sudo dip www-data plugdev lpadmin sambashare
@@ -240,7 +240,7 @@ tables. Tstconfig has the following commands to 'query' their contents:
 *   property: to select a certain row
 *   assert_*: to check the values of a row
 
-I've shown how with these simple commands you can perform a variety of tests
+This page has shown how with these simple commands you can perform a variety of tests
 and enforce security and good configuration on your systems.
 
  [1]: http://www.ducea.com/2007/12/05/howto-disable-a-user-account-in-linux/

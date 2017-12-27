@@ -138,9 +138,7 @@ If you use other configuration management tools (such as Puppet, Chef or
 Ansible), Tstconfig is a nice "belt and braces" check that costs nothing and
 gives good confidence of a system's integrity.
 
-## To learn more
-
-Documentation:
+## Documentation
 
 *   [[Installing and running]] 
 *   [[Example for ufw]]

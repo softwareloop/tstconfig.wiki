@@ -148,7 +148,6 @@ Run the test as usual with `tstconfig ufw.tstconfig`
 In the previous example, ufw was configured to allow traffic directed to ssh. If
 we had other rules for other protocols (http, smtp, etc) the situation would be
 conceptually similar and we could add more assertions to test these other rules.
-I'll leave this as a simple exercise.
 
 Instead, a more interesting scenario is when we have more than one rule for the
 same port. Let's assume we had the following firewall rules:

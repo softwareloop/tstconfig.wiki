@@ -1,5 +1,5 @@
 Tstconfig makes it easy to keep an eye on your server's security configuration
-(and other configurations in general). This tutorial shows how to install it and
+(and other configurations in general). This page shows how to install it and
 run it.
 
 ## System requirements

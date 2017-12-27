@@ -145,8 +145,3 @@ Like netstat, there are many Linux commands (`iptables --list` for the firewall,
 `free` for memory usage, not to mention anything that can be read from the
 `/proc` virtual file system) that show the system's runtime status in the form
 of simple tables that can parsed and checked automatically.
-
-To know more about Tstconfig and how it can be used to enhance security, see its
-[introductory blog post][1].
-
- [1]: http://softwareloop.com/tstconfig-automatic-configuration-testing-for-fun-and-security/
